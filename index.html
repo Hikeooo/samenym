@@ -3,33 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aide et contact · Samenym</title>
-<meta name="description" content="Aide et contact pour Samenym, l’app qui aide deux parents à trouver un prénom.">
+<title>Samenym, trouvez le prénom à deux</title>
+<meta name="description" content="L’app qui aide deux parents à choisir un prénom : chacun swipe de son côté, et seuls les prénoms aimés par les deux apparaissent.">
+<meta name="theme-color" content="#dde7ff">
+<link rel="canonical" href="https://hikeooo.github.io/samenym/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://hikeooo.github.io/samenym/">
+<meta property="og:title" content="Trouvez LE prénom à deux, sans vous disputer">
+<meta property="og:description" content="L’app qui aide deux parents à choisir un prénom : chacun swipe de son côté, et seuls les prénoms aimés par les deux apparaissent.">
+<meta property="og:image" content="https://hikeooo.github.io/samenym/partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.png">
 <link rel="apple-touch-icon" href="icone.png">
+<link rel="preload" href="polices/BagelFatOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="accueil.css">
 </head>
-<body>
-<header class="tete">
-<nav><a href="">Samenym</a><a href="">Aide</a><a href="confidentialite/">Confidentialité</a></nav>
-<div><section><h1>Besoin d’un coup de main ?</h1><p>Les réponses aux questions courantes sont ici. Pour tout le reste, écrivez-nous.</p></section><svg viewBox="-112 -112 224 224" aria-hidden="true"><path d="M0 -100 A100 100 0 0 0 0 100 Z" fill="#FF5A3C" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M0 -100 A100 100 0 0 0 0 100 Z" fill="#FF5A3C"/><path d="M0 -100 A100 100 0 0 1 0 100 Z" fill="#3563F0" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M0 -100 A100 100 0 0 1 0 100 Z" fill="#3563F0"/><g fill="none" stroke="#1B1D4D" stroke-width="9" stroke-linecap="round"><path d="M-54 -14 Q-40 -34 -26 -14"/><path d="M26 -14 Q40 -34 54 -14"/><path d="M0 48 Q-34 48 -50 20"/><path d="M0 48 Q34 48 50 20"/></g></svg></div>
+<body class="accueil">
+<header>
+<nav><a href="./">Samenym</a><a href="aide/">Aide</a><a href="confidentialite/">Confidentialité</a></nav>
+<div class="heros">
+<section>
+<h1>Trouvez LE prénom à deux, sans vous disputer</h1>
+<p>Vous swipez, votre moitié aussi. Samenym ne garde que les prénoms que vous aimez tous les deux.</p>
+<p class="bientot">Bientôt sur iPhone</p>
+</section>
+<div class="duo" role="img" aria-label="Deux moitiés de visage hésitent entre plusieurs prénoms, puis se rejoignent sur Jade."><div class="mots" aria-hidden="true"><span class="g">Léon</span><span class="d">Nour</span><span class="g deux">Alba</span><span class="d deux">Gabin</span><b>Jade</b></div><svg viewBox="-150 -118 300 236" aria-hidden="true"><g class="gauche"><path d="M0 -100 A100 100 0 0 0 0 100 Z" fill="#FF5A3C" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M0 -100 A100 100 0 0 0 0 100 Z" fill="#FF5A3C"/></g><g class="droite"><path d="M0 -100 A100 100 0 0 1 0 100 Z" fill="#3563F0" stroke="#fff" stroke-width="10" stroke-linejoin="round"/><path d="M0 -100 A100 100 0 0 1 0 100 Z" fill="#3563F0"/></g><g class="gauche"><g class="ouvert"><ellipse cx="-40" cy="-20" rx="10" ry="14" fill="#1B1D4D"/><circle cx="-36" cy="-26" r="4" fill="#fff"/></g><g fill="none" stroke="#1B1D4D" stroke-width="9" stroke-linecap="round"><path class="ferme" d="M-54 -14 Q-40 -34 -26 -14"/><path d="M0 48 Q-34 48 -50 20"/></g></g><g class="droite"><g class="ouvert"><ellipse cx="40" cy="-20" rx="10" ry="14" fill="#1B1D4D"/><circle cx="44" cy="-26" r="4" fill="#fff"/></g><g fill="none" stroke="#1B1D4D" stroke-width="9" stroke-linecap="round"><path class="ferme" d="M26 -14 Q40 -34 54 -14"/><path d="M0 48 Q34 48 50 20"/></g></g></svg></div>
+</div>
 </header>
 <main>
-<h2>Nous écrire</h2>
-<p>Dites-nous ce qui se passe et le modèle de votre iPhone. Une capture d’écran aide souvent.</p>
-<a class="bouton" href="mailto:samenym@evolenstudio.fr?subject=Samenym">Écrire à samenym@evolenstudio.fr</a>
-<h2>Questions courantes</h2>
-<details><summary>Relier nos deux téléphones</summary><p>Chacun installe Samenym sur son iPhone. À l’accueil, ouvrez l’écran d’invitation : votre code à six caractères s’y trouve. Envoyez-le à votre moitié, qui le saisit sous « Vous avez reçu un code ? » puis touche « Relier nos comptes ». Une seule personne doit entrer le code de l’autre.</p></details>
-<details><summary>Le code ne marche pas</summary><p>Vérifiez que ce n’est pas votre propre code, et que personne d’autre ne l’a déjà utilisé. Si vous êtes déjà en couple dans l’app, il faut d’abord toucher « Séparer les comptes ».</p></details>
-<details><summary>Un seul de nous deux doit payer ?</summary><p>Oui. C’est un achat unique, sans abonnement, qui ouvre tous les prénoms aux deux comptes reliés. Si vous séparez les comptes, l’accès reste à la personne qui a payé.</p></details>
-<details><summary>J’ai payé, mais l’accès est toujours bloqué</summary><p>Attendez quelques instants, puis rouvrez l’app. Si rien ne change, ouvrez l’écran d’achat et touchez « Restaurer mes achats », avec le compte Apple qui a servi à payer. Si c’est votre moitié qui a payé, vérifiez que vos comptes sont bien reliés.</p></details>
-<details><summary>Être remboursé</summary><p>Les paiements passent par Apple, qui traite aussi les remboursements : faites la demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
-<details><summary>Je change de téléphone</summary><p>« Restaurer mes achats » vous rend l’accès payé. En revanche, vos choix et vos matchs sont attachés au compte de l’ancien téléphone, et l’app ne sait pas encore les transférer. Notez vos prénoms préférés avant de changer.</p></details>
-<details><summary>Arrêter ou retrouver les notifications</summary><p>L’anecdote du jour se coupe dans l’app, à l’écran « Réglages ». Pour toutes les notifications, matchs compris, allez dans les réglages de l’iPhone, puis Notifications, puis Samenym.</p></details>
-<details><summary>Supprimer mon compte</summary><p>Dans l’app, ouvrez « Réglages » puis touchez « Supprimer mon compte ». Vos choix, vos matchs et vos réponses sont effacés aussitôt, pour toujours. Votre moitié perd aussi vos matchs communs, et l’accès complet si c’est vous qui l’aviez payé. Désinstaller l’app ne supprime pas le compte.</p></details>
-<details><summary>Une erreur sur un prénom</summary><p>Écrivez-nous le prénom et ce qui ne va pas, avec une source si vous en avez une. Nous corrigerons la fiche.</p></details>
+<h2>Comment ça marche</h2>
+<ol class="panneaux"><li class="swipe"><div><h3>Chacun swipe de son côté</h3><p>Un code relie vos deux téléphones. Ensuite, c’est oui, non ou j’adore, chacun à son rythme.</p></div><img src="captures/swipe.webp" width="760" height="1405" alt="L’écran de swipe : une carte au prénom de Jade, avec les boutons Non, J’adore et Oui." loading="lazy"></li><li class="histoire"><div><h3>Un prénom vous intrigue ?</h3><p>Touchez la carte. Au dos : son origine, son sens et ses chiffres en France.</p></div><img src="captures/histoire.webp" width="760" height="1405" alt="Le dos de la carte Zoé : origine grecque, sens « la vie », rang et nombre de naissances." loading="lazy"></li><li class="match"><div><h3>Deux oui, c’est un match</h3><p>Vous ne voyez que les prénoms qui vous plaisent à tous les deux. Vos simples oui restent secrets.</p></div><img src="captures/match.webp" width="760" height="1405" alt="L’écran de match : les deux moitiés du visage réunies autour du prénom Jade." loading="lazy"></li></ol>
+<section class="liste">
+<h2>Plus de 84 000 prénoms du monde entier</h2>
+<p>Près de 30 000 ont déjà leur fiche, avec leur origine ou leur sens. Filtrez par longueur, rareté, âge ou origine, et cherchez celui que vous avez en tête.</p>
+</section>
+<section class="prix">
+<h2>Un seul paie, pour les deux</h2>
+<p>Commencez gratuitement. Pour tout débloquer, c’est 9,99 € une seule fois pour le couple, à vie. Pas d’abonnement, pas de pub.</p>
+</section>
+<section class="suite">
+<h2>On vous prévient à la sortie</h2>
+<p>Suivez-nous sur <a href="https://www.tiktok.com/@samenym.app">TikTok</a>, <a href="https://www.instagram.com/samenym.app/">Instagram</a> ou <a href="https://www.youtube.com/@samenym">YouTube</a> pour savoir quand Samenym arrive sur l’App Store.</p>
+
+</section>
 </main>
 <footer>
+<p class="liens"><a href="aide/">Aide et contact</a><a href="confidentialite/">Confidentialité</a><a href="https://www.tiktok.com/@samenym.app">TikTok</a><a href="https://www.instagram.com/samenym.app/">Instagram</a><a href="https://www.youtube.com/@samenym">YouTube</a></p>
 <p><strong>Samenym</strong> est éditée par Adrien Laisné, entrepreneur individuel (EI), exerçant sous le nom commercial Evolen Studio. SIREN 101 620 748.</p>
 <p>3 rue Charcot, 35590 L’Hermitage, France. Téléphone : <a href="tel:+33756931006">07 56 93 10 06</a></p>
 <p>Directeur de la publication : Adrien Laisné.</p>

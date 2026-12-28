@@ -26,3 +26,4 @@ summary{padding:16px 0;font-weight:700;font-size:18px;cursor:pointer}
 dl{margin:0 0 14px}dt{font-weight:700;margin-top:18px}dd{margin:2px 0 0;max-width:42em}
 footer{background:var(--soleil);padding:28px max(20px,calc(50% - 380px))}footer p{margin:0 0 6px}
 @media(max-width:560px){.tete div{flex-direction:column-reverse;align-items:flex-start}.tete svg{width:140px}}
+footer .liens{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:14px;max-width:none}.liens a{padding:8px 0;font-weight:700}

@@ -9,7 +9,7 @@ a{color:inherit;text-underline-offset:3px}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--bleu);outline-offset:3px;border-radius:6px}
 .tete{background:var(--fond);padding:20px max(20px,calc(50% - 380px)) 36px}
 nav{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;margin-bottom:28px}
-nav a{padding:10px 0;font-weight:700}
+nav a{padding:10px 0;font-weight:700}@media(max-width:400px){nav{column-gap:15px}}
 nav a:first-child{font:400 24px Bagel,Figtree,sans-serif;text-decoration:none;margin-right:auto}
 .tete div{display:flex;gap:28px;align-items:center;justify-content:space-between}
 .tete svg{width:190px;flex:none}

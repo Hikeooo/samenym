@@ -55,19 +55,3 @@
 .panneaux img{max-width:300px}
 .liste,.prix,.suite{padding-block:56px}
 }
-
-/* Maquettes de la page anglaise, en attendant les captures de l'app en anglais. */
-.maquette{width:100%;max-width:340px;padding-bottom:44px}
-.carte{position:relative;height:420px;padding:32px 26px;border:7px solid #fff;border-radius:32px;overflow:hidden;rotate:-1.5deg;text-align:center}
-.carte.soleil{background:var(--soleil)}.carte.menthe{background:#9fe3c3}
-.maquette b{display:block;font:400 48px/1.1 Bagel,Figtree,sans-serif;margin-bottom:8px}
-.carte.dos{text-align:left}.carte.dos b{font-size:38px}
-.carte dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin:18px 0}
-.carte dl div,.carte dt{margin:0}.carte dt{font-weight:500;font-size:14px;line-height:1.3}.carte dd{font-weight:700}
-.separe{position:absolute;left:0;bottom:-10px;width:100%;display:block}
-.separe .ouvert{opacity:1;animation:none}.separe .ferme{opacity:0;animation:none}
-.separe .gauche{transform:translate(-14px,0) rotate(-7deg);animation:none}.separe .droite{transform:translate(14px,0) rotate(7deg);animation:none}
-.boutons{display:flex;justify-content:center;gap:26px;margin-top:26px;font-weight:700;font-size:15px;text-align:center}
-.boutons i{display:grid;place-items:center;width:60px;height:60px;margin:0 auto 6px;border-radius:50%;background:#fff;font:700 24px/1 Figtree,system-ui,sans-serif}
-.boutons span:nth-child(2) i{background:var(--encre);color:var(--soleil)}.boutons span:nth-child(3) i{background:var(--tomate)}
-.reunis{text-align:center;padding-top:24px}.reunis svg{display:block;width:76%;margin:0 auto 24px}
